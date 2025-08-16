@@ -1,0 +1,19 @@
+IT22221100 - DL Lab _02
+
+1) When the number of hidden layers increase, the accuracy of the model increases.
+	With small amount of hidden layers, the model only learn very simple boundaries, but once the number of hidden layers increase, the model become much more complex and the accuracy also increases. but the completion time also be increased
+
+Eg :
+Accuracy for 1 hidden units: 67.5 %
+Accuracy for 2 hidden units: 67.25 %
+Accuracy for 3 hidden units: 90.75 %
+Accuracy for 4 hidden units: 90.5 %
+Accuracy for 5 hidden units: 91.25 %
+Accuracy for 20 hidden units: 90.0 %
+Accuracy for 50 hidden units: 90.25 %
+Accuracy for 100 hidden units: 90.75 %
+Accuracy for 150 hidden units: 91.0 %
+
+
+2) according to the above example also we can see that when the number of hidden layers are low, the model have so little data to be captured so the accuracy is in a low stage. once the number of layers are increased, then the model have enough and more data to work with. Therefor the accuracy of the predicted data also be higher. 
+But extreamly high hidden layers can cause of overfitting where the training accurancy is higher but the training accuruncy becomes lower as the model adupts to the dataset.
